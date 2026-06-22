@@ -1,0 +1,106 @@
+:root {
+    --primary-blue: #2A3B4C;
+    --bg-warm: #f4efe6; 
+}
+
+html, body {
+    background-color: var(--bg-warm) !important;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #333333;
+    min-height: 100vh;
+}
+
+.custom-navbar {
+    background-color: #ffffff;
+    border-bottom: 4px solid #f1c40f;
+}
+
+.text-primary-dark {
+    color: var(--primary-blue) !important;
+}
+
+.btn-white {
+    background-color: #ffffff;
+    color: var(--primary-blue);
+    border: 1px solid #e0e0e0;
+}
+.btn-white:hover {
+    background-color: #f8f9fa;
+}
+
+/* === BLOQUEO NUCLEAR DE SELECCIÓN Y ANIMACIÓN === */
+.action-card,
+.action-card * {
+    cursor: pointer !important; 
+    -webkit-user-select: none !important;  
+    -moz-user-select: none !important;     
+    -ms-user-select: none !important;      
+    user-select: none !important;          
+    -webkit-user-drag: none !important;    
+}
+
+.action-card {
+    background-color: #ffffff;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+    border-radius: 16px;
+    border-bottom: 4px solid transparent !important;
+    will-change: transform, box-shadow;
+}
+
+.action-card:hover {
+    transform: translateY(-10px) scale(1.02) !important; 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12) !important; 
+    border-bottom: 4px solid var(--primary-blue) !important; 
+}
+
+.icon-circle, .avatar-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-circle {
+    width: 90px;
+    height: 90px;
+    background-color: rgba(13, 110, 253, 0.1);
+}
+
+.bg-primary-light { background-color: rgba(13, 110, 253, 0.08); }
+.bg-success-light { background-color: rgba(25, 135, 84, 0.08); }
+.bg-info-light { background-color: rgba(13, 202, 240, 0.08); }
+
+.custom-table th {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    color: #6c757d;
+    border-bottom: 2px solid #eaeaea;
+    background-color: #fbfbfb;
+}
+
+.custom-table td {
+    vertical-align: middle;
+    border-bottom: 1px solid #f3f1ed;
+}
+
+/* Colores Dinámicos para Notas (Aprobado/Desaprobado) */
+.input-nota.text-success { color: #198754 !important; }
+.input-nota.text-danger { color: #dc3545 !important; }
+
+.form-control:focus, .form-select:focus {
+    box-shadow: none;
+    border: 1px solid var(--primary-blue) !important;
+    background-color: #fff !important;
+}
+
+.fadeIn {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
